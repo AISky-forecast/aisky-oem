@@ -16,7 +16,7 @@ RD-GNN (Residual Decomposition Graph Neural Network) couples meteorological and 
 ## Repository Structure
 
 ```text
-RD-GNN/
+aisky-oem/
 ├── example/                # Sample 48h input window and station metadata
 ├── weights/                # Model weights directory
 │   └── rdgnn_full.pth      # Released TorchScript model (download from Releases)
@@ -41,8 +41,8 @@ RD-GNN/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/ZhouYang2025/RD-GNN.git
-   cd RD-GNN
+   git clone https://github.com/AISky-forecast/aisky-oem.git
+   cd aisky-oem
    ```
 2. Create a Python environment and install dependencies (`torch==2.6.0`, `numpy>=1.24`, `pandas>=2.0`):
 
